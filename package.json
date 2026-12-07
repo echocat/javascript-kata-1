@@ -41,7 +41,7 @@
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-yml": "^3.10.1",
     "globals": "^17.14.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2",
     "yaml-eslint-parser": "^2.1.0"
