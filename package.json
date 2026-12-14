@@ -37,7 +37,7 @@
     "@eslint/json": "^2.1.2",
     "@eslint/markdown": "^9.0.0",
     "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-yml": "^3.10.1",
     "globals": "^17.15.0",
